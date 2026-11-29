@@ -11,6 +11,7 @@ import {
   ActivityIndicator,
 } from 'react-native';
 
+// Import functions for retrieving and saving notes
 import { getNotes, saveNotes } from './StorageService';
 
 export default function App() {
@@ -218,6 +219,7 @@ const styles = StyleSheet.create({
     color: '#64748b',
     marginBottom: 20,
   },
+  // Styling for the note input field
   input: {
     backgroundColor: '#fff',
     borderWidth: 1,
@@ -228,6 +230,7 @@ const styles = StyleSheet.create({
     textAlignVertical: 'top',
     fontSize: 16,
   },
+  // Styling for the Add Note and Update Note button
   addButton: {
     backgroundColor: '#2563eb',
     padding: 15,
@@ -253,6 +256,8 @@ const styles = StyleSheet.create({
     marginBottom: 12,
     color: '#1e293b',
   },
+
+   // Styling for each individual note container
   noteItem: {
     backgroundColor: '#fff',
     padding: 15,
@@ -265,23 +270,30 @@ const styles = StyleSheet.create({
     color: '#334155',
     marginBottom: 12,
   },
+    // Arranges the Edit and Delete buttons horizontally
   actions: {
     flexDirection: 'row',
     justifyContent: 'flex-end',
     gap: 10,
   },
+
+    // Styling for the Edit button
   editButton: {
     backgroundColor: '#16a34a',
     paddingVertical: 8,
     paddingHorizontal: 18,
     borderRadius: 6,
   },
+
+   // Styling for the Delete button
   deleteButton: {
     backgroundColor: '#dc2626',
     paddingVertical: 8,
     paddingHorizontal: 18,
     borderRadius: 6,
   },
+
+   // Styling for the message displayed when there are no notes
   emptyText: {
     textAlign: 'center',
     color: '#94a3b8',
