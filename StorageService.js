@@ -3,7 +3,6 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const STORAGE_KEY = 'my_notes';
 
-// READ: Get saved notes from device storage
 export const getNotes = async () => {
   try {
     const storedNotes = await AsyncStorage.getItem(STORAGE_KEY);
